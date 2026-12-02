@@ -7,6 +7,7 @@ I build practical software for food operators, schools, and remote workers.
 **What I'm building**
 
 - **[Open Flex Work™](https://openflex-one.vercel.app/)** — real USA remote work, zero ghosts, 1-tap Introvert-Friendly & No Education Needed filters
+- **Built Already™** — copy-paste AI agent packs, 7 paid skills, 312 Feather icons, and a one-page Landing Page starter (v1.5.1)
 - **GetCrowd™** — food truck spots, permits, and profit, in one place
 - **School Kitchen OS™** — food safety, temp logging, and inspection proof
 - **CRTA Asset Tracker™** — FERPA-compliant, NFC-tagged device tracking for schools
