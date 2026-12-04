@@ -7,11 +7,14 @@ I build practical software for food operators, schools, and remote workers.
 **What I'm building**
 
 - **[Open Flex Work™](https://openflex-one.vercel.app/)** — real USA remote work, zero ghosts, 1-tap Introvert-Friendly & No Education Needed filters
-- **Built Already™** — copy-paste AI agent packs, 7 paid skills, 312 Feather icons, and a one-page Landing Page starter (v1.5.1)
+- **Built Already™** — finished, tested, ready to ship. Copy-paste AI agent packs, 7 paid skills, 312 paid Feather icons, and a one-page Landing Page starter (v1.2.0). Solo $49 one-time, Team $299/year.
 - **GetCrowd™** — food truck spots, permits, and profit, in one place
 - **School Kitchen OS™** — food safety, temp logging, and inspection proof
 - **CRTA Asset Tracker™** — FERPA-compliant, NFC-tagged device tracking for schools
 - **Human HQ™** — the method that reads the human behind the draft and writes in their voice
+- **Token Skills** — free. Never pay to read the same thing twice. Your agent checks a file's short mark before reading it, and skips what it already knows.
+
+**How it all fits together** — Token Skills sit underneath everything: one list, one folder, marks. Human HQ is the voice. Github-skills is the hands. Built Already is the done. Feather Themes is the look. Free first: Token Skills and the Feather free kit. Paid after: Human HQ, Built Already, github-skills. The full map, with a demo you can try, is on the way with the new page.
 
 **Open source (MIT)** — [agent-etiquette](https://github.com/kelli-dotcom/agent-etiquette) ([demo](https://kelli-dotcom.github.io/agent-etiquette/preview/)), [archetype-agent-vault](https://github.com/kelli-dotcom/archetype-agent-vault) ([demo](https://kelli-dotcom.github.io/archetype-agent-vault/preview/)), [empathy-marketing-skills](https://github.com/kelli-dotcom/empathy-marketing-skills) ([demo](https://kelli-dotcom.github.io/empathy-marketing-skills/preview/)), [feather-themes](https://github.com/kelli-dotcom/feather-themes) ([demo](https://kelli-dotcom.github.io/feather-themes/preview/)), [github-trending-kit](https://github.com/kelli-dotcom/github-trending-kit) ([demo](https://kelli-dotcom.github.io/github-trending-kit/preview/)), [stack-blueprints](https://github.com/kelli-dotcom/stack-blueprints) ([demo](https://kelli-dotcom.github.io/stack-blueprints/preview/)), [universal-master-context](https://github.com/kelli-dotcom/universal-master-context) ([demo](https://kelli-dotcom.github.io/universal-master-context/preview/)) · [MISTAKES.md](https://github.com/kelli-dotcom/MISTAKES-md)
 
