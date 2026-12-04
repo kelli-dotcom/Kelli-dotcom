@@ -6,7 +6,7 @@ I build practical software for food operators, schools, and remote workers.
 
 **What I'm building**
 
-- **Token Skills** — free. Never pay to read the same thing twice. Your agent checks a file's short mark before reading it, and skips what it already knows.
+- **Token Skills** — free. Never pay to read the same thing twice. Your agent checks a file's short mark — a tag made from its size and what's inside it — before reading it, and skips what it already knows.
 - **[Open Flex Work™](https://openflex-one.vercel.app/)** — real USA remote work, zero ghosts, 1-tap Introvert-Friendly & No Education Needed filters
 - **Built Already™** — finished, tested, ready to ship. Copy-paste AI agent packs, 7 paid skills, 312 paid Feather icons, and a one-page Landing Page starter (v1.2.0). Solo $49 one-time, Team $299/year.
 - **GetCrowd™** — food truck spots, permits, and profit, in one place
