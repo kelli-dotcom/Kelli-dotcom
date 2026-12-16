@@ -8,13 +8,12 @@ I build practical software for food operators, schools, and remote workers. My h
 
 - **Token Skills** — free. Never pay to read the same thing twice. Your agent checks a file's short mark before reading it, and skips what it already knows.
 - **Open Flex Work™** — remote work tools, built for people who need real options.
-- **Built Already™** — finished agent skill packs, tested and ready to use.
 - **GetCrowd™** — food truck tools, in one place.
 - **School Kitchen OS™** — school kitchen tools, built by someone who ran one.
 - **CRTA Asset Tracker™** — device tracking for schools.
 - **Likeness Audit™** — the method that reads the human behind the draft and writes in their voice.
 
-**Open source (MIT)** — [agent-etiquette](https://github.com/kelli-dotcom/agent-etiquette) ([demo](https://kelli-dotcom.github.io/agent-etiquette/preview/)), [archetype-agent-vault](https://github.com/kelli-dotcom/archetype-agent-vault) ([demo](https://kelli-dotcom.github.io/archetype-agent-vault/preview/)), [empathy-marketing-skills](https://github.com/kelli-dotcom/empathy-marketing-skills) ([demo](https://kelli-dotcom.github.io/empathy-marketing-skills/preview/)), [github-trending-kit](https://github.com/kelli-dotcom/github-trending-kit) ([demo](https://kelli-dotcom.github.io/github-trending-kit/preview/)), [stack-blueprints](https://github.com/kelli-dotcom/stack-blueprints) ([demo](https://kelli-dotcom.github.io/stack-blueprints/preview/)), [universal-master-context](https://github.com/kelli-dotcom/universal-master-context) ([demo](https://kelli-dotcom.github.io/universal-master-context/preview/)) · [MISTAKES.md](https://github.com/kelli-dotcom/MISTAKES-md)
+**Open source (MIT)** — [archetype-agent-vault](https://github.com/kelli-dotcom/archetype-agent-vault) ([demo](https://kelli-dotcom.github.io/archetype-agent-vault/preview/)), [empathy-marketing-skills](https://github.com/kelli-dotcom/empathy-marketing-skills) ([demo](https://kelli-dotcom.github.io/empathy-marketing-skills/preview/)), [github-trending-kit](https://github.com/kelli-dotcom/github-trending-kit) ([demo](https://kelli-dotcom.github.io/github-trending-kit/preview/)), [stack-blueprints](https://github.com/kelli-dotcom/stack-blueprints) ([demo](https://kelli-dotcom.github.io/stack-blueprints/preview/)), [universal-master-context](https://github.com/kelli-dotcom/universal-master-context) ([demo](https://kelli-dotcom.github.io/universal-master-context/preview/)) · [MISTAKES.md](https://github.com/kelli-dotcom/MISTAKES-md)
 
 I write [Tech Worth Knowing](https://kelli-dotcom.github.io/worth-knowing/index.html) — tech finds, honestly checked.
 
