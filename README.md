@@ -12,8 +12,6 @@ I build practical software for food operators, schools, and remote workers. My h
 - **CRTA Asset Tracker™** — device tracking for schools.
 - **Likeness Audit™** — writing in the human voice behind the draft.
 
-**Open source (MIT)** — [MISTAKES.md](https://github.com/kelli-dotcom/MISTAKES-md)
-
 I write [Tech Worth Knowing](https://kelli-dotcom.github.io/worth-knowing/index.html) — tech finds, honestly checked.
 
 Kitchen lead and certified PIC turned builder. Reach me: crtatechsolutions@gmail.com · [LinkedIn](https://www.linkedin.com/in/kelli-reeves-jennings-66113b43b/)
